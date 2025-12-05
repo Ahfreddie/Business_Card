@@ -1,0 +1,91 @@
+body {
+  background-color: #243d52;
+  font-family: Arial, sans-serif;
+  color: #2b2b2b;
+}
+
+p {
+  margin: 5px;
+}
+
+/* Links Styling */
+a {
+  text-decoration: none;
+  color: #4a6c8a;
+  font-weight: 500;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+a:active {
+  color: #243d52; /* pressed state */
+}
+
+a:visited {
+  color: #5a7d99; /* soft cool blue*/
+}
+
+a:hover {
+  color: #2f4e68; /* deeper cool blue */
+  text-decoration: underline;
+}
+
+/* card design */
+.business-card {
+  width: 300px;
+  padding: 20px;
+  margin-top: 100px;
+  text-align: center;
+  font-size: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #faf6f2;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(158, 90, 90, 0.18);
+}
+
+.image-wrapper {
+  position: relative; /* allows the drip to be positioned inside */
+  display: inline-block; /* shrink-wraps to image width */
+}
+
+/* Profile Image styling */
+.profile-image {
+  max-width: 100%;
+  display: block;
+  border-top-left-radius: 20px; /* rounded corners at the top only*/
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 0;
+}
+
+.drip {
+  position: absolute;
+  bottom: 0; /* sticks to bottom of image */
+  right: 0; /* positions it at the center */
+  width: 250px; /* tweak to make bigger/smaller */
+  height: 20px; /* tweak to adjust the drip “length” */
+  background-color: #faf6f2; /* same as card background so it blends */
+  border-top-left-radius: 20px;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* just an aesthetic */
+.hole {
+  position: absolute;
+  top: 05px;
+  right: 115px;
+  width: 75px;
+  height: 20px;
+  background-color: #243d52;
+  border-top-left-radius: 05px;
+  border-top-right-radius: 05px;
+  border-bottom-left-radius: 05px;
+  border-bottom-right-radius: 05px;
+}
+
+.social-media a {
+  margin: 0 10px;
+}
