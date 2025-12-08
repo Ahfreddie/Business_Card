@@ -32,7 +32,8 @@ a:hover {
 /* card design */
 .business-card {
   width: 300px;
-  padding: 20px;
+  /*  padding: 20px; */
+  padding-bottom: 20px;
   margin-top: 100px;
   text-align: center;
   font-size: 16px;
@@ -40,8 +41,7 @@ a:hover {
   margin-right: auto;
   background-color: #faf6f2;
   border-radius: 16px;
-  padding: 20px;
-  box-shadow: 0 4px 12px rgba(158, 90, 90, 0.18);
+  box-shadow: 0 4px 12px rgba(36, 61, 82, 0.25);
 }
 
 .image-wrapper {
@@ -55,7 +55,7 @@ a:hover {
   display: block;
   border-top-left-radius: 20px; /* rounded corners at the top only*/
   border-top-right-radius: 20px;
-  border-bottom-left-radius: 20px;
+  border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
 }
 
